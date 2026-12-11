@@ -1,0 +1,118 @@
+{
+  "working_base": "395911f19a9fbca3b93981151abfd4c2d7626eb8",
+  "branches": {
+    "backend/feat": "4c88e6231cba77d59d149c5d66fd27e1afcf3aa5",
+    "dev-back-test": "cf12f2469345dba75319d40520330b1fbcf3cc3d",
+    "dev-backend": "898d63d5a57cfc87494bd4b2baa689d35ca5bc3b",
+    "dev-front": "395911f19a9fbca3b93981151abfd4c2d7626eb8",
+    "feature/home-filtering": "d29118e460b99ccd03b66f54135cd36a0d81dc2e",
+    "front/api-chore": "14864e747fe0c97528e67a9451fc72476c6d369d",
+    "front/api-chote": "c126e9fa8da4c854b4e01d520c2dad734ff5bf86",
+    "front/config-icon": "f3c7400487f43571d544046061ab1ee8fd0c0260",
+    "front/config-notification": "ac60b4d28f426dc912c2b7ead2c309e5aee2135b",
+    "front/config-setting": "806fccb0608f989494fedccc246bfca1fdb49b68",
+    "front/design-business-home": "e5d9994f81c7b76cc27563a2c36270672e48cc66",
+    "front/design-changePW": "eaf19333e5c5940bd557ecfc0f1db87372125f06",
+    "front/design-chat": "4a62bfdc5a63031ed0399ecfb5d0b265bbe64ca4",
+    "front/design-create-meeting": "01231fff59dcf16c0ef3fbeaad39a5bd870537d1",
+    "front/design-home": "4951d8f1dad499b0af5d593307df7b647d8647d3",
+    "front/design-home-store": "f919dc88c2199e65e9086f66d0e2a583b21a1417",
+    "front/design-layout": "d02b31e943bafd8e067027bdf941d380f62a7c69",
+    "front/design-meeting": "03c3d9f1d216d43b7157dbcb2dc66c89e0c7569e",
+    "front/design-mypage": "cd7ba7c423aba13c402a9ee74edc13fcaf85c973",
+    "front/design-navigator": "324b11260f936348ffb968eee499380abedb994c",
+    "front/design-review": "05c77a8db84429b0c9077553ae4178cd7f454e67",
+    "front/feat-api": "91c0cf06a3060dbdd2c855f6f2f5ed64b2b7d10b",
+    "front/feat-auto-login": "2ca2845805e1ad36f45d14bfa6ab5475b9186a61",
+    "front/feat-business-calendar": "edb4956533f5faa814490fa8dae3c79c7c72ae61",
+    "front/feat-business-home": "88a6821f709991df21a981f7e915d137b516151a",
+    "front/feat-business-setting": "78c49a43fbee96436d8efafd2b70fb94df96d10a",
+    "front/feat-business-signup": "03f7e999359534f246ebd59bdf4e3d8d8ec6ce90",
+    "front/feat-chat": "fe50ba69330790505e3cc3f4e0ef184a528258da",
+    "front/feat-image": "8c144b2ee0f2aacc6af56357fe8771f695953d3a",
+    "front/feat-meeting-api": "d5bce8079383a6ca19e6e31449eaa1a9a159b3db",
+    "front/feat-mypage-api": "38f938275859c5b59d2504b6c8a9f8ab909ceccb",
+    "front/feat-push": "493bb8ab61d178a6b521f50c2bc7230a5f5ab287",
+    "front/fix-navigate": "f2d74cba6dcd4ad85ee17b91e62c0be31527b042",
+    "main": "f6cd11b6e8e1bf6319026c69006c1b2c5fd1e27b"
+  },
+  "commit_trees": {
+    "898d63d5a57cfc87494bd4b2baa689d35ca5bc3b": "b1d0cc7fcd0448d4350075cf6d76692694e99a75"
+  },
+  "tree_entries": {
+    "b1d0cc7fcd0448d4350075cf6d76692694e99a75": [
+      [
+        "100644 blob 5008ddfcf53c02e82d7eee2e57c38e5672ef89f6",
+        ".DS_Store"
+      ],
+      [
+        "040000 tree 24644c48874efbccccc2abe2a73c1061e8f037ec",
+        ".expo"
+      ],
+      [
+        "040000 tree 559b6f99118d8383ac98f7120ceb3b726a3d5a4c",
+        ".github"
+      ],
+      [
+        "100644 blob 2c11d89485a1b03196c491a2ee1797b2e94f83b0",
+        ".gitignore"
+      ],
+      [
+        "100644 blob 448939fc2b99dfe89f1e0f186f4399166b075a0e",
+        "README.md"
+      ],
+      [
+        "100644 blob 59b1198033c5d79a8d6b9c3846acc972e5120b1b",
+        "SAMPLE_README1.md"
+      ],
+      [
+        "040000 tree 4a39f155d7218d27090418bb442e7678f8cced41",
+        "docs"
+      ],
+      [
+        "040000 tree cfb6b3a8cbad8db5d2c0e347ce016024eb13e35e",
+        "moigoFront"
+      ],
+      [
+        "040000 tree a49b0dd6d937ec4ce5ef032742d0325d80368b23",
+        "node_modules"
+      ],
+      [
+        "100644 blob bae2b44c696d10843019679fdb6d24b873dd9d9e",
+        "package-lock.json"
+      ],
+      [
+        "100644 blob 20d251c7edd362078f341ab325629c5138c91d5c",
+        "package.json"
+      ],
+      [
+        "040000 tree 70bde0ec5058092ae97c21ba86f6f9b3d83de71a",
+        "src"
+      ]
+    ],
+    "4a39f155d7218d27090418bb442e7678f8cced41": [
+      [
+        "100644 blob 84b93c4aa9b09986dcba4de15ea28f48a98a39e4",
+        "DB_create_sql"
+      ],
+      [
+        "100644 blob ef22d0622810f110cb2cdc1c61afd7b4da238095",
+        "api-spec.md"
+      ],
+      [
+        "100644 blob 98d9bb556d284dcbe1ceef62734b4bc0d031235f",
+        "socket_spec.md"
+      ],
+      [
+        "100644 blob e1eb89626682b77c1d3ae6cb43c1f8cde9231e2c",
+        "모이GO SW창업캠프 계획서(주제 수정 ver.).hwp"
+      ]
+    ]
+  },
+  "blobs": {
+    "ef22d0622810f110cb2cdc1c61afd7b4da238095": {
+      "append_to": "0b4d4fd7403c6a4469168be81b7051d3bd6986ee",
+      "file": "local-history/changes/docs/api-spec.md.append"
+    }
+  }
+}
